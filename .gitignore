@@ -1,0 +1,48 @@
+# ── Appium / WDIO artifacts ───────────────────────────────────
+reports/
+allure-results/
+allure-report/
+.wdio-*
+
+# ── Node ──────────────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+
+# ── 🔐 Secrets ────────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.cer
+*.mobileprovision
+mnemonic.txt
+seed.txt
+seed-phrase.txt
+private_key.txt
+secrets.json
+keystore.jks
+*.keystore
+
+# ── iOS build artifacts ───────────────────────────────────────
+*.ipa
+*.app
+DerivedData/
+*.xcarchive
+
+# ── Android build artifacts ───────────────────────────────────
+*.apk
+*.aab
+*.dex
+
+# ── Screenshots & Videos ──────────────────────────────────────
+screenshots/
+videos/
+*.png
+*.mp4
+
+# ── OS & Editor ───────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/settings.json
+.idea/
